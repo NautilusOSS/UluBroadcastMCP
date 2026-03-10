@@ -1,0 +1,17 @@
+{
+  "name": "ulu-broadcast-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for broadcasting signed transactions and querying blockchain networks",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "algosdk": "^3.0.0",
+    "zod": "^3.23.0"
+  },
+  "keywords": ["mcp", "algorand", "voi", "broadcast", "transactions"],
+  "license": "MIT"
+}
